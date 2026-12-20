@@ -1,0 +1,8 @@
+Фотографии для сайта ЧистоПлан — источники изображений из интернета.
+
+hero: https://labottegaditerroni.com/cdn/shop/files/Insalata_Mista_1_900x.jpg?v=1747230121
+mealprep: https://kenh14cdn.com/2018/5/6/eatclean-tap1-1-1525589957963597614758.jpg
+bowl: https://shaunaskitchen.ca/cdn/shop/files/IMG_8463.heic?v=1743607523&width=1500
+containers: https://veggiechick.com/wp-content/uploads/2020/05/Batch-Cooking-Meal-Prep-1024x1024.jpg
+salad: https://www.bemyguestpcs.com/cdn/shop/files/IMG-0074_580x.jpg?v=1746733353
+veggie: https://celfloveorganics.com/cdn/shop/files/Image7.jpg?v=1713931883&width=1445

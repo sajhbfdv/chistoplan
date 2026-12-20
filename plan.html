@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ЧистоПлан — сервис персонального питания">
+  <title>План питания — ЧистоПлан</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container head">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">ч</span>
+        <span>Чисто<span class="brand-light">План</span>
+          <small>ПИТАНИЕ В БАЛАНСЕ</small>
+        </span>
+      </a>
+      <button class="menu-toggle" aria-label="Открыть меню">☰</button>
+      <nav class="nav">
+        <a class="" href="index.html">Главная</a>
+        <a class="active" href="plan.html">План питания</a>
+        <a class="" href="recipes.html">Рецепты</a>
+        <a class="" href="about.html">О проекте</a>
+        <a class="" href="contacts.html">Контакты</a>
+      </nav>
+      <a class="head-cta" href="plan.html">Мой рацион <span>↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">ПЕРСОНАЛЬНЫЙ ПОДХОД</span>
+        <h1>Твой план <em>питания</em></h1>
+        <p>Ответь на несколько вопросов — и собери пример дневного меню под свои предпочтения.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container plan-layout">
+        <div class="planner panel">
+          <span class="eyebrow">ШАГ 1 · ТВОИ ПРЕДПОЧТЕНИЯ</span>
+          <h2>Немного о тебе</h2>
+          <form id="profileForm">
+            <label>Как к тебе обращаться?<input name="name" placeholder="Твоё имя" required></label>
+            <label>Какая у тебя цель?
+              <select name="goal">
+                <option>Сбалансированное питание</option>
+                <option>Больше энергии</option>
+                <option>Разнообразить рацион</option>
+                <option>Планировать приёмы пищи</option>
+              </select>
+            </label>
+            <label>Тип питания
+              <select name="type">
+                <option>Без ограничений</option>
+                <option>Вегетарианское</option>
+                <option>Без рыбы</option>
+                <option>Без молочных продуктов</option>
+              </select>
+            </label>
+            <label>Сколько приёмов пищи удобно?
+              <select name="meals">
+                <option>3 приёма пищи</option>
+                <option>4 приёма пищи</option>
+                <option>5 приёмов пищи</option>
+              </select>
+            </label>
+            <button class="btn btn-dark" type="submit">Сохранить предпочтения ↗</button>
+            <p class="form-hint">Это демонстрационный конструктор, не медицинская рекомендация.</p>
+          </form>
+        </div>
+
+        <div class="daily-plan">
+          <span class="eyebrow">ПРИМЕР ДНЯ</span>
+          <h2 id="planGreeting">Твой день в балансе</h2>
+          <p class="muted">Пример сбалансированного меню для вдохновения.</p>
+
+          <div class="meal-row">
+            <div class="meal-time">08:00</div>
+            <img src="https://images.unsplash.com/photo-1490716961549-9c2b9a7f3b3e?w=240&q=80" alt="Завтрак">
+            <div>
+              <small>ЗАВТРАК</small>
+              <b>Овсяная каша с ягодами</b>
+              <span>Овсянка · ягоды · йогурт</span>
+            </div>
+          </div>
+
+          <div class="meal-row">
+            <div class="meal-time">13:00</div>
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=240&q=80" alt="Обед">
+            <div>
+              <small>ОБЕД</small>
+              <b>Боул с овощами и крупой</b>
+              <span>Крупа · овощи · нут</span>
+            </div>
+          </div>
+
+          <div class="meal-row">
+            <div class="meal-time">19:00</div>
+            <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=240&q=80" alt="Ужин">
+            <div>
+              <small>УЖИН</small>
+              <b>Запечённая рыба с зеленью</b>
+              <span>Рыба · овощи · лимон</span>
+            </div>
+          </div>
+
+          <div class="tip">
+            <b>Маленькая подсказка</b>
+            <p>Ориентируйся на чувство голода и насыщения, пей воду в течение дня и выбирай разнообразные продукты.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand brand-footer" href="index.html">
+          <span class="brand-mark">ч</span>
+          <span>Чисто<span class="brand-light">План</span>
+            <small>ПИТАНИЕ В БАЛАНСЕ</small>
+          </span>
+        </a>
+        <p>Понятный подход к сбалансированному питанию — без строгих запретов и сложных правил.</p>
+      </div>
+      <div>
+        <b>Разделы</b>
+        <a href="plan.html">План питания</a>
+        <a href="recipes.html">Рецепты</a>
+        <a href="about.html">О проекте</a>
+      </div>
+      <div>
+        <b>Связаться</b>
+        <a href="mailto:hello@chistoplan.ru">hello@chistoplan.ru</a>
+        <a href="contacts.html">Форма обратной связи</a>
+        <span>Пн–Пт · 9:00–18:00</span>
+      </div>
+    </div>
+    <div class="container copyright">© 2026 ЧистоПлан. Учебный проект.</div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ЧистоПлан — сервис персонального питания">
+  <title>Контакты — ЧистоПлан</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container head">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">ч</span>
+        <span>Чисто<span class="brand-light">План</span>
+          <small>ПИТАНИЕ В БАЛАНСЕ</small>
+        </span>
+      </a>
+      <button class="menu-toggle" aria-label="Открыть меню">☰</button>
+      <nav class="nav">
+        <a class="" href="index.html">Главная</a>
+        <a class="" href="plan.html">План питания</a>
+        <a class="" href="recipes.html">Рецепты</a>
+        <a class="" href="about.html">О проекте</a>
+        <a class="active" href="contacts.html">Контакты</a>
+      </nav>
+      <a class="head-cta" href="plan.html">Мой рацион <span>↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">МЫ НА СВЯЗИ</span>
+        <h1>Есть вопрос? <em>Напиши нам</em></h1>
+        <p>Поделись предложением или расскажи, что хотелось бы улучшить в проекте.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contacts-layout">
+        <div class="contact-details">
+          <span class="eyebrow">КОНТАКТЫ</span>
+          <h2>Давай общаться</h2>
+          <p class="muted">Мы открыты к идеям и обратной связи.</p>
+          <div class="contact-line">
+            <span>✉</span>
+            <div>
+              <small>ПОЧТА</small>
+              <b>hello@chistoplan.ru</b>
+            </div>
+          </div>
+          <div class="contact-line">
+            <span>◷</span>
+            <div>
+              <small>ВРЕМЯ ОТВЕТА</small>
+              <b>Обычно в течение 1–2 рабочих дней</b>
+            </div>
+          </div>
+          <div class="contact-line">
+            <span>⌖</span>
+            <div>
+              <small>ФОРМАТ</small>
+              <b>Онлайн-проект</b>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form panel" id="contactForm">
+          <span class="eyebrow">ОБРАТНАЯ СВЯЗЬ</span>
+          <h2>Напиши сообщение</h2>
+          <label>Имя<input required placeholder="Как тебя зовут?"></label>
+          <label>Email<input type="email" required placeholder="name@example.com"></label>
+          <label>Сообщение<textarea rows="5" required placeholder="Твой вопрос или идея..."></textarea></label>
+          <button class="btn btn-dark" type="submit">Отправить сообщение ↗</button>
+          <p class="form-hint">Демонстрационная форма: сообщение не отправляется на сервер.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand brand-footer" href="index.html">
+          <span class="brand-mark">ч</span>
+          <span>Чисто<span class="brand-light">План</span>
+            <small>ПИТАНИЕ В БАЛАНСЕ</small>
+          </span>
+        </a>
+        <p>Понятный подход к сбалансированному питанию — без строгих запретов и сложных правил.</p>
+      </div>
+      <div>
+        <b>Разделы</b>
+        <a href="plan.html">План питания</a>
+        <a href="recipes.html">Рецепты</a>
+        <a href="about.html">О проекте</a>
+      </div>
+      <div>
+        <b>Связаться</b>
+        <a href="mailto:hello@chistoplan.ru">hello@chistoplan.ru</a>
+        <a href="contacts.html">Форма обратной связи</a>
+        <span>Пн–Пт · 9:00–18:00</span>
+      </div>
+    </div>
+    <div class="container copyright">© 2026 ЧистоПлан. Учебный проект.</div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>

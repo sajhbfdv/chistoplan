@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ЧистоПлан — сервис персонального питания">
+  <title>Рецепты — ЧистоПлан</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container head">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">ч</span>
+        <span>Чисто<span class="brand-light">План</span>
+          <small>ПИТАНИЕ В БАЛАНСЕ</small>
+        </span>
+      </a>
+      <button class="menu-toggle" aria-label="Открыть меню">☰</button>
+      <nav class="nav">
+        <a class="" href="index.html">Главная</a>
+        <a class="" href="plan.html">План питания</a>
+        <a class="active" href="recipes.html">Рецепты</a>
+        <a class="" href="about.html">О проекте</a>
+        <a class="" href="contacts.html">Контакты</a>
+      </nav>
+      <a class="head-cta" href="plan.html">Мой рацион <span>↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">ВДОХНОВЕНИЕ НА КУХНЕ</span>
+        <h1>Рецепты для <em>каждого дня</em></h1>
+        <p>Простые блюда из доступных продуктов — сохраняй идеи и возвращайся к любимым.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="recipe-tools">
+          <div class="searchbox">⌕ <input id="recipeSearch" placeholder="Найти блюдо..."></div>
+          <div class="filter-pills">
+            <button class="pill active" data-filter="all">Все</button>
+            <button class="pill" data-filter="Завтрак">Завтраки</button>
+            <button class="pill" data-filter="Обед">Обеды</button>
+            <button class="pill" data-filter="Ужин">Ужины</button>
+          </div>
+        </div>
+
+        <div class="recipe-grid" id="recipeGrid">
+          <article class="recipe-card" data-category="Завтрак">
+            <img src="https://shaunaskitchen.ca/cdn/shop/files/IMG_8463.heic?v=1743607523&width=1500" alt="Боул">
+            <div class="recipe-body">
+              <small>ЗАВТРАК · 15 МИН</small>
+              <h3>Йогурт-боул с фруктами</h3>
+              <p>Йогурт, сезонные фрукты, орехи и немного семян.</p>
+              <button class="save-btn">♡ Сохранить</button>
+            </div>
+          </article>
+
+          <article class="recipe-card" data-category="Обед">
+            <img src="https://kenh14cdn.com/2018/5/6/eatclean-tap1-1-1525589957963597614758.jpg" alt="Салат с курицей">
+            <div class="recipe-body">
+              <small>ОБЕД · 25 МИН</small>
+              <h3>Салат с овощами и белком</h3>
+              <p>Свежие овощи, зелень, нут или курица и лёгкая заправка.</p>
+              <button class="save-btn">♡ Сохранить</button>
+            </div>
+          </article>
+
+          <article class="recipe-card" data-category="Ужин">
+            <img src="https://www.bemyguestpcs.com/cdn/shop/files/IMG-0074_580x.jpg?v=1746733353" alt="Овощной салат">
+            <div class="recipe-body">
+              <small>УЖИН · 20 МИН</small>
+              <h3>Зелёный салат с семенами</h3>
+              <p>Листовая зелень, огурец, томаты и семена.</p>
+              <button class="save-btn">♡ Сохранить</button>
+            </div>
+          </article>
+
+          <article class="recipe-card" data-category="Обед">
+            <img src="https://veggiechick.com/wp-content/uploads/2020/05/Batch-Cooking-Meal-Prep-1024x1024.jpg" alt="Контейнеры с едой">
+            <div class="recipe-body">
+              <small>ОБЕД · 30 МИН</small>
+              <h3>Боул для meal prep</h3>
+              <p>Крупа, запечённые овощи и любимый источник белка.</p>
+              <button class="save-btn">♡ Сохранить</button>
+            </div>
+          </article>
+
+          <article class="recipe-card" data-category="Завтрак">
+            <img src="https://celfloveorganics.com/cdn/shop/files/Image7.jpg?v=1713931883&width=1445" alt="Свежие овощи">
+            <div class="recipe-body">
+              <small>ЗАВТРАК · 10 МИН</small>
+              <h3>Тост с авокадо</h3>
+              <p>Цельнозерновой хлеб, авокадо, зелень и яйцо.</p>
+              <button class="save-btn">♡ Сохранить</button>
+            </div>
+          </article>
+
+          <article class="recipe-card" data-category="Ужин">
+            <img src="https://labottegaditerroni.com/cdn/shop/files/Insalata_Mista_1_900x.jpg?v=1747230121" alt="Овощная тарелка">
+            <div class="recipe-body">
+              <small>УЖИН · 15 МИН</small>
+              <h3>Большая овощная тарелка</h3>
+              <p>Разные текстуры, яркие овощи и домашний соус.</p>
+              <button class="save-btn">♡ Сохранить</button>
+            </div>
+          </article>
+        </div>
+
+        <p id="noRecipes" class="empty-state" hidden>Ничего не найдено. Попробуй изменить запрос.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand brand-footer" href="index.html">
+          <span class="brand-mark">ч</span>
+          <span>Чисто<span class="brand-light">План</span>
+            <small>ПИТАНИЕ В БАЛАНСЕ</small>
+          </span>
+        </a>
+        <p>Понятный подход к сбалансированному питанию — без строгих запретов и сложных правил.</p>
+      </div>
+      <div>
+        <b>Разделы</b>
+        <a href="plan.html">План питания</a>
+        <a href="recipes.html">Рецепты</a>
+        <a href="about.html">О проекте</a>
+      </div>
+      <div>
+        <b>Связаться</b>
+        <a href="mailto:hello@chistoplan.ru">hello@chistoplan.ru</a>
+        <a href="contacts.html">Форма обратной связи</a>
+        <span>Пн–Пт · 9:00–18:00</span>
+      </div>
+    </div>
+    <div class="container copyright">© 2026 ЧистоПлан. Учебный проект.</div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
